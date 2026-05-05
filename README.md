@@ -4,6 +4,24 @@
 
 A portfolio-level full-stack web app that analyzes prompt weaknesses, generates 3 optimized variants, scores each across 4 dimensions, and recommends the best one with a full rationale.
 
+🌐 **Live Demo:** [promptlab-ai-ruby.vercel.app](https://promptlab-ai-ruby.vercel.app)
+
+---
+
+## Screenshots
+
+| Home | Optimizer |
+|------|-----------|
+| ![Home](screenshots/Home.jpeg) | ![Optimizer](screenshots/optimizer.png) |
+
+| Weakness Analysis | Score Comparison |
+|-------------------|-----------------|
+| ![Weakness Analysis](screenshots/weakness-analysis.png) | ![Scores](screenshots/scores.jpeg) |
+
+| History |
+|---------|
+| ![History](screenshots/history.png) |
+
 ---
 
 ## Features
